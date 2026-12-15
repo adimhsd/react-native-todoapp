@@ -2,6 +2,12 @@
 
 Aplikasi **To-Do List** berbasis **React Native (Expo)** dengan desain **Burgundy Premium Theme** yang modern, minimalis, elegan, dan responsif untuk perangkat Android maupun iOS. Seluruh data tugas disimpan secara lokal menggunakan `@react-native-async-storage/async-storage`.
 
+## Tampilan Aplikasi
+
+<p align="center">
+  <img src="./ss-todoapp.jpeg" alt="Tampilan Aplikasi My Tasks (Burgundy Premium Theme)" width="320" />
+</p>
+
 ## Fitur Utama
 
 - **Tambah & Tandai Tugas**: Tambahkan tugas baru melalui kolom input dan tombol `+`, serta tandai selesai/belum selesai dengan menekan kartu tugas.
@@ -68,5 +74,6 @@ TodoApp/
 ├── app.json        # Konfigurasi aplikasi Expo
 ├── package.json    # Daftar dependensi dan skrip npm
 ├── assets/         # Ikon dan aset gambar aplikasi
+├── ss-todoapp.jpeg # Screenshot tampilan aplikasi
 └── README.md       # Dokumentasi proyek
 ```
